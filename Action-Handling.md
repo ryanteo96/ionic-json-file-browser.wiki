@@ -1,0 +1,80 @@
+# Action Handling
+
+As Ionic JSON File Browser provides various actions, you would need to write your own action handlers.
+
+| Actions       | Description                                   |
+| ------------- | --------------------------------------------- |
+| open          | Open functionality for the nodes in the tree. |
+
+
+How To Implement:
+We would need to import several modules and also creating a handler module.
+
+app.module.ts:
+```typescript
+import { HandlerModule } from './handler.module';
+import { OpenHandler } from './open.handler';
+
+@NgModule({
+    imports: [
+        ...
+        HandlerModule.forRoot([OpenHandler]),
+        ...
+    ]
+})
+```
+
+handler.module.ts:
+```typescript
+import { NgModule, ModuleWithProviders, APP_INITIALIZER } from '@angular/core';
+import { NgxsModule } from '@ngxs/store';
+
+const noopFactory = () => {
+  return (): Promise<void> => {
+    return Promise.resolve();
+  }
+}
+
+@NgModule({
+  imports:[
+    NgxsModule,
+  ]
+})
+export class HandlerModule {
+  static forRoot(handlers: any[] = []): ModuleWithProviders {
+    return {
+      ngModule: HandlerModule,
+      providers: [
+        ...handlers,
+        {
+          provide: APP_INITIALIZER,
+          multi: true,
+          useFactory: noopFactory,
+          deps: handlers
+        }
+      ]
+    };
+  }
+}
+```
+
+open.handler.ts:
+```typescript
+import { Injectable } from '@angular/core';
+import { Actions, ofActionSuccessful } from '@ngxs/store';
+import { Open } from 'ionic-json-file-browser';
+
+@Injectable()
+export class OpenHandler {
+  constructor(private actions$: Actions) {
+    console.log('open handler created');
+
+    this.actions$.pipe(
+      ofActionSuccessful(Open)
+    ).subscribe(action => {
+      // substitute this with your own implementation
+      console.log('Open handled via OpenHandler');
+    })
+  }
+}
+```
