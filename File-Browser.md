@@ -1,6 +1,7 @@
+# Importing Data
 Ionic JSON File Browser would need 2 JSON objects: Node and Entity, to generate the File Browser. An example of the JSON object is shown below.
 
-Node JSON:
+## Node JSON
 ```json
 [
  {
@@ -32,7 +33,7 @@ Node JSON:
 ```
 Note: -1 on the parent field would indicate that the item does not belong to any parent.
 
-Entity JSON:
+## Entity JSON
 ```json
 [
  {
@@ -63,8 +64,18 @@ Entity JSON:
 ]
 ```
 Note: The id field is corresponding to the id field in the Node JSON object.
-
-Generating File Browser:
+# Generating File Browser
+As you saw in the example in the homepage, we used this function to generate the File Browser.
 ```typescript
-generateFileBrowser(Node, Entity, 0);
+this.fileBrowser.generateFileBrowser(node, entity, 0);
 ```
+## Syntax
+```typescript
+generateFileBrowser(node, entity, id)
+```
+## Argument Details
+| Argument | Type        | Description                                                 |
+| -------- | ----------- | ----------------------------------------------------------- |
+| node     | JSON object | Imported JSON object containing information of the nodes    |
+| entity   | JSON object | Imported JSON object containing information of the entities |
+| id       | Integer     | Item to render at the start of the file browser             |
