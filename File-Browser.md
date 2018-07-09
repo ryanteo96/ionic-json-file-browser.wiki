@@ -63,3 +63,8 @@ Entity JSON:
 ]
 ```
 Note: The id field is corresponding to the id field in the Node JSON object.
+
+Generating File Browser:
+```typescript
+generateFileBrowser(Node, Entity, 0);
+```
