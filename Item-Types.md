@@ -2,11 +2,11 @@ Currently Ionic JSON File Tree supports a number of item types. These item types
 ### Supported File Types
 | File Type | Icon | Context Menu |
 | --------- |:----:|:------------:|
-| Folder    | ✅   | ✅           |
-| File      | ✅   | ✅           |
-| PDF       | ✅   | ❌           |
-| Word      | ✅   | ❌           |
-| Excel     | ✅   | ❌           |
-| Image     | ✅   | ❌           |
+| folder    | ✅   | ✅           |
+| file      | ✅   | ✅           |
+| pdf       | ✅   | ❌           |
+| word      | ✅   | ❌           |
+| excel     | ✅   | ❌           |
+| image     | ✅   | ❌           |
 
 There are plans to support more item types. If there are any suggestions, let us know by opening an issue!
