@@ -5,3 +5,6 @@ Currently Ionic JSON File Tree supports a number of item types. These item types
 | --------- |:----:|:------------:|
 | Folder    | ✅   | ✅           |
 | File      | ✅   | ✅           |
+
+
+There are plans to support more item types. If there are any suggestions, let us know by opening an issue!
