@@ -5,7 +5,7 @@ As Ionic JSON File Browser provides various actions, you would need to write you
 | open          | Open functionality for the nodes in the tree. |
 
 
-### How to Implement:
+# Implementation
 We would need to import several modules and also creating a handler module.
 
 app.module.ts:
