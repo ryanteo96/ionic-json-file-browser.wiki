@@ -1,8 +1,9 @@
 As Ionic JSON File Browser provides various actions, you would need to write your own action handlers.
 
-| Actions       | Description                                   | Argument(s)|
-| ------------- | --------------------------------------------- | ---------- |
-| open          | Open functionality for the nodes in the tree. | Node ID    |
+| Actions       | Description                                   | Argument(s)           |
+| ------------- | --------------------------------------------- | --------------------- |
+| Open          | Open functionality for the nodes in the tree. | node_id               |
+| NewFolder     | Creating a new folder in the tree.            | parent_id, folder_name|
 
 
 # Implementation
