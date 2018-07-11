@@ -1,8 +1,8 @@
 As Ionic JSON File Browser provides various actions, you would need to write your own action handlers.
 
-| Actions       | Description                                   |
-| ------------- | --------------------------------------------- |
-| open          | Open functionality for the nodes in the tree. |
+| Actions       | Description                                   | Argument(s)|
+| ------------- | --------------------------------------------- | ---------- |
+| open          | Open functionality for the nodes in the tree. | Node ID    |
 
 
 # Implementation
