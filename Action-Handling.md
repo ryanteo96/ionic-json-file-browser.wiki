@@ -69,7 +69,7 @@ export class OpenHandler {
 
     this.actions$.pipe(
       ofActionSuccessful(Open)
-    ).subscribe(action => {
+    ).subscribe(({ node_id }) => {
       // substitute this with your own implementation
       console.log('Open handled via OpenHandler');
     })
