@@ -39,27 +39,27 @@ Note: -1 on the parent field would indicate that the item does not belong to any
  {
     "id": 0,
     "name": "Rutledge",
-    "type": "Folder"
+    "type": "folder"
  },
  {
     "id": 1,
     "name": "Sybil",
-    "type": "Folder"
+    "type": "file"
  },
  {
     "id": 2,
     "name": "Wong",
-    "type": "Folder"
+    "type": "pdf"
  },
  {
     "id": 3,
     "name": "Banks",
-    "type": "File"
+    "type": "archive"
  },
  {
     "id": 4,
     "name": "Clarke",
-    "type": "File"
+    "type": "word"
  },
 ]
 ```
