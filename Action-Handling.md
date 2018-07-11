@@ -73,6 +73,7 @@ export class OpenHandler {
     ).subscribe(({ node_id }) => {
       // substitute this with your own implementation
       console.log('Open handled via OpenHandler');
+      console.log(node_id);
     })
   }
 }
