@@ -2,7 +2,7 @@ As Ionic JSON File Browser provides various actions, you would need to write you
 
 | Actions       | Description                                   | Argument(s)             | Type             |
 | ------------- | --------------------------------------------- | ----------------------- | ---------------- |
-| Open          | Open functionality for the nodes in the tree. | node_id                 | number           |
+| Open          | Open functionality for the nodes in the tree. | node_id                 | number[]         |
 | NewFolder     | Create a new folder in the tree.              | parent_id<br>folder_name| number<br>string |
 | Rename        | Rename node in the tree.                      | node_id<br>new_name     | number<br>string |
 | Delete        | Delete node in the tree.                      | node_id                 | number[]         |
