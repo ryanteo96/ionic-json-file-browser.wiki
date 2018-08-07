@@ -5,7 +5,10 @@ As Ionic JSON File Browser provides various actions, you would need to write you
 | Open          | Open functionality for the nodes in the tree. | node_id                 | number[]         |
 | NewFolder     | Create a new folder in the tree.              | parent_id<br>folder_name| number<br>string |
 | Rename        | Rename node in the tree.                      | node_id<br>new_name     | number<br>string |
-| Delete        | Delete node in the tree.                      | node_id                 | number[]         |
+| Download      | Download one/more node in the tree.           | node_id                 | number[]         |
+| Upload        | Upload files to the tree                      | parent_id               | number           |
+| Delete        | Delete one/more node in the tree.             | node_id                 | number[]         |
+| Properties    | Properties of one/more nodes in the tree.     | node_id                 | number[]         |
 
 # Implementation
 We would need to import several modules and also creating a handler module.
