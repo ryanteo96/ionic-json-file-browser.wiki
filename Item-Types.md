@@ -5,13 +5,13 @@ These item types will have its own icon and also context menu.
 | --------- |:----:|:------------:|
 | folder    | ✅   | ✅           |
 | file      | ✅   | ✅           |
-| pdf       | ✅   | ❌           |
-| word      | ✅   | ❌           |
-| excel     | ✅   | ❌           |
-| image     | ✅   | ❌           |
-| video     | ✅   | ❌           |
-| archive   | ✅   | ❌           |
-| code      | ✅   | ❌           |
+| pdf       | ✅   | ✅           |
+| word      | ✅   | ✅           |
+| excel     | ✅   | ✅           |
+| image     | ✅   | ✅           |
+| video     | ✅   | ✅           |
+| archive   | ✅   | ✅           |
+| code      | ✅   | ✅           |
 
 Ionic JSON File Tree would get the file types from the Entity JSON object.
 ### Entity JSON
