@@ -28,7 +28,7 @@ export class HomePage implements OnInit {
     constructor(public fileBrowser: FileBrowser) {}
 
     ngOnInit() {
-        this.fileBrowser.generateFileBrowser(node, entity, 0);
+        this.fileBrowser.generateFileBrowser(node, entity, "0");
     }
 }
 ```
