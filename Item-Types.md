@@ -18,27 +18,27 @@ Ionic JSON File Tree would get the file types from the Entity JSON object.
 ```json
 [
  {
-    "id": 0,
+    "id": "0",
     "name": "Rutledge",
     "type": "folder"
  },
  {
-    "id": 1,
+    "id": "1",
     "name": "Sybil",
     "type": "file"
  },
  {
-    "id": 2,
+    "id": "2",
     "name": "Wong",
     "type": "pdf"
  },
  {
-    "id": 3,
+    "id": "3",
     "name": "Banks",
     "type": "archive"
  },
  {
-    "id": 4,
+    "id": "4",
     "name": "Clarke",
     "type": "word"
  },
